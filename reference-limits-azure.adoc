@@ -18,6 +18,7 @@ Cloud Volumes ONTAP ha limiti di configurazione dello storage per garantire oper
 
 
 
+[[maximum-system-capacity-by-license]]
 == Capacità massima del sistema per licenza
 
 La capacità massima del sistema per un sistema Cloud Volumes ONTAP è determinata dalla relativa licenza. La capacità massima del sistema include lo storage basato su disco e lo storage a oggetti utilizzato per il tiering dei dati.
@@ -51,6 +52,7 @@ Il limite di capacità è per l'intera coppia ha. Non è per nodo. Ad esempio, s
 
 
 
+[[aggregate-limits]]
 == Limiti aggregati
 
 Cloud Volumes ONTAP utilizza lo storage Azure come dischi e li raggruppa in _aggregati_. Gli aggregati forniscono storage ai volumi.
@@ -80,6 +82,7 @@ Note:
 
 
 
+[[disk-and-tiering-limits-by-vm-size]]
 == Limiti di dischi e tiering in base alle dimensioni delle macchine virtuali
 
 I limiti di capacità variano a seconda delle dimensioni delle macchine virtuali utilizzate e se si utilizza un sistema a nodo singolo o una coppia ha.
@@ -98,6 +101,7 @@ I limiti non includono il disco root, il disco core e la VNVRAM.
 
 
 
+[[limits-for-capacity-based-licensing]]
 === Limiti per le licenze basate sulla capacità
 
 I seguenti limiti di disco si applicano ai sistemi Cloud Volumes ONTAP che utilizzano un pacchetto di licenza basato sulla capacità. https://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/concept-licensing.html["Scopri le opzioni di licenza di Cloud Volumes ONTAP"^]
@@ -325,6 +329,7 @@ I seguenti limiti di disco si applicano ai sistemi Cloud Volumes ONTAP che utili
 |===
 
 
+[[limits-for-node-based-licensing]]
 === Limiti per le licenze basate su nodo
 
 I seguenti limiti di disco si applicano ai sistemi Cloud Volumes ONTAP che utilizzano licenze basate su nodo, che è il modello di licenza di generazione precedente che consente di concedere in licenza Cloud Volumes ONTAP per nodo. Le licenze basate su nodo sono ancora disponibili per i clienti esistenti.
@@ -612,6 +617,7 @@ Le coppie HA hanno due tipi di configurazione: Il blob di pagina e l'area di dis
 ====
 
 
+[[storage-vm-limits]]
 == Limiti delle VM di storage
 
 Alcune configurazioni consentono di creare ulteriori VM di storage (SVM) per Cloud Volumes ONTAP.
@@ -657,6 +663,7 @@ Le VM di storage configurate per il disaster recovery (DR) non richiedono una li
 
 
 
+[[file-and-volume-limits]]
 == Limiti di file e volumi
 
 [cols="22,22,56"]
@@ -699,6 +706,7 @@ Le VM di storage configurate per il disaster recovery (DR) non richiedono una li
 
 
 
+[[iscsi-storage-limits]]
 == Limiti dello storage iSCSI
 
 [cols="3*"]

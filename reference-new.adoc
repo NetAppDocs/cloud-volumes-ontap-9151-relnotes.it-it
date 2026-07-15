@@ -20,6 +20,7 @@ Nella versione più recente della NetApp Console sono state introdotte anche fun
 
 
 
+[[9-15-1-p16-22-december-2025]]
 == 9.15.1 P16 (22 dicembre 2025)
 
 La patch 9.15.1 P16 è ora disponibile per Cloud Volumes ONTAP per tutti i provider cloud. La console ti chiederà di aggiornare i tuoi sistemi esistenti a questa versione di patch.
@@ -28,6 +29,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-p15-24-october-2025]]
 == 9.15.1 P15 (24 ottobre 2025)
 
 La patch 9.15.1 P15 è ora disponibile per Cloud Volumes ONTAP per tutti i provider cloud. La console ti chiederà di aggiornare i tuoi sistemi esistenti a questa versione di patch.
@@ -36,6 +38,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-p14-09-october-2025]]
 == 9.15.1 P14 (09 ottobre 2025)
 
 La patch 9.15.1 P14 è ora disponibile per Cloud Volumes ONTAP per tutti i provider cloud. La console ti chiederà di aggiornare i tuoi sistemi esistenti a questa versione di patch.
@@ -44,6 +47,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-p13-09-october-2025]]
 == 9.15.1 P13 (09 ottobre 2025)
 
 La patch 9.15.1 P13 è ora disponibile per Cloud Volumes ONTAP per tutti i provider cloud. La console ti chiederà di aggiornare i tuoi sistemi esistenti a questa versione di patch.
@@ -52,6 +56,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-p12-22-august-2025]]
 == 9.15.1 P12 (22 agosto 2025)
 
 La patch 9.15.1 P12 è ora disponibile per Cloud Volumes ONTAP per tutti i provider cloud. BlueXP ti chiederà di aggiornare i tuoi sistemi esistenti a questa versione di patch.
@@ -60,6 +65,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-p11-04-july-2025]]
 == 9.15.1 P11 (04 luglio 2025)
 
 La patch 9.15.1 P11 è ora disponibile per Cloud Volumes ONTAP per tutti i cloud provider. BlueXP richiederà di aggiornare i sistemi esistenti a questa versione di patch.
@@ -68,6 +74,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-p10-29-may-2025]]
 == 9.15.1 P10 (29 maggio 2025)
 
 La patch 9.15.1 P10 è ora disponibile per Cloud Volumes ONTAP per tutti i cloud provider. BlueXP richiederà di aggiornare i sistemi esistenti a questa versione di patch.
@@ -76,6 +83,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-p8-17-april-2025]]
 == 9.15.1 P8:00 (17 aprile 2025)
 
 La patch 9.15.1 P8 è ora disponibile per Cloud Volumes ONTAP per tutti i cloud provider. BlueXP richiederà di aggiornare i sistemi esistenti a questa versione di patch.
@@ -84,6 +92,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-p7-10-march-2025]]
 == 9.15.1 P7:00 (10 marzo 2025)
 
 La patch 9.15.1 P7 è ora disponibile per Cloud Volumes ONTAP per tutti i cloud provider. BlueXP richiederà di aggiornare i sistemi esistenti a questa versione di patch.
@@ -92,6 +101,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-p7-10-march-2025]]
 == 9.15.1 P7:00 (10 marzo 2025)
 
 La patch 9.15.1 P7 è ora disponibile per Cloud Volumes ONTAP per tutti i cloud provider. BlueXP richiederà di aggiornare i sistemi esistenti a questa versione di patch.
@@ -100,6 +110,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-p6-20-january-2025]]
 == 9.15.1 P6 (20 gennaio 2025)
 
 La patch 9.15.1 P6 è ora disponibile per Cloud Volumes ONTAP per tutti i cloud provider. BlueXP richiederà di aggiornare i sistemi esistenti a questa versione di patch.
@@ -108,6 +119,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-p5-20-january-2025]]
 == 9.15.1 P5 (20 gennaio 2025)
 
 La patch 9.15.1 P5 è ora disponibile per Cloud Volumes ONTAP per tutti i cloud provider. BlueXP richiederà di aggiornare i sistemi esistenti a questa versione di patch.
@@ -116,6 +128,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-p4-25-november-2024]]
 == 9.15.1 P4:00 (25 novembre 2024)
 
 La patch 9.15.1 P4 è ora disponibile per Cloud Volumes ONTAP per tutti i cloud provider. BlueXP richiederà di aggiornare i sistemi esistenti a questa versione di patch.
@@ -124,6 +137,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-p3-29-october-2024]]
 == 9.15.1 P3:00 (29 ottobre 2024)
 
 La patch 9.15.1 P3 è ora disponibile per Cloud Volumes ONTAP per tutti i cloud provider. BlueXP richiederà di aggiornare i sistemi esistenti a questa versione di patch.
@@ -132,6 +146,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-p2-14-october-2024]]
 == 9.15.1 P2:00 (14 ottobre 2024)
 
 La patch 9.15.1 P2 è ora disponibile per Cloud Volumes ONTAP per tutti i cloud provider. BlueXP richiederà di aggiornare i sistemi esistenti a questa versione di patch.
@@ -140,6 +155,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-p1-03-september-2024]]
 == 9.15.1 P1 (03 settembre 2024)
 
 La patch 9.15.1 P1 è ora disponibile per Cloud Volumes ONTAP per tutti i cloud provider. BlueXP richiederà di aggiornare i sistemi esistenti a questa versione di patch.
@@ -148,6 +164,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-ga-22-august-2024]]
 == 9.15.1 GA (22 agosto 2024)
 
 Cloud Volumes ONTAP 9.15.1 GA è ora disponibile in AWS, Azure e Google Cloud. La versione GA è disponibile per la distribuzione e l'aggiornamento.
@@ -156,6 +173,7 @@ Questa release include le seguenti funzionalità e miglioramenti per Azure. Cont
 
 
 
+[[support-for-premium-ssd-v2-managed-disks-in-azure]]
 === Supporto per dischi SSD Premium v2 gestiti in Azure
 
 I dischi gestiti SSD Premium da v2 TB sono ora supportati nei sistemi Cloud Volumes ONTAP in Azure. Questi dischi premium forniscono performance superiori con latenza inferiore a un costo inferiore per coppie nodo singolo e ha (High Availability, alta disponibilità), rispetto ai dischi SSD gestiti Premium. Come per gli altri dischi gestiti, le dimensioni massime del disco sono 32 TiB. È possibile configurare le performance (capacità, throughput e IOPS) di un disco gestito SSD Premium da v2 GB, permettendo ai carichi di lavoro di essere convenienti e soddisfacendo al contempo le mutevoli esigenze di performance.
@@ -164,6 +182,7 @@ https://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/concept-storage.html#az
 
 
 
+[[deploy-ha-pairs-in-single-availability-zones-in-azure]]
 === Implementa coppie ha in singole zone di disponibilità in Azure
 
 A partire da Cloud Volumes ONTAP 9.15.1, è possibile implementare istanze di macchine virtuali in modalità ha in singole zone di disponibilità (AZS) in Azure. A differenza delle precedenti implementazioni non zonali, Cloud Volumes ONTAP 9.15.1 utilizza i Scale Set di macchine virtuali Microsoft in modalità di orchestrazione flessibile per distribuire tutte le risorse, inclusi domini di errore separati all'interno della stessa AZ, garantendo una disponibilità ottimale. Per impostazione predefinita, questa modalità di distribuzione utilizza dischi SSD Premium v2 gestiti quando vengono soddisfatte le seguenti condizioni:
@@ -177,6 +196,7 @@ Se uno di questi criteri non viene soddisfatto, la precedente modalità di distr
 
 
 
+[[support-for-virtual-machines-scale-sets-to-unify-all-azure-ha-types]]
 === Supporto per macchine virtuali Scale Set per unificare tutti i tipi ha Azure
 
 Cloud Volumes ONTAP 9.15.1 sfrutta i Scale Set delle macchine virtuali in modalità di orchestrazione flessibile in Azure per implementare istanze di macchine virtuali in singole zone di disponibilità per coppie ha. Copre tutti i gusti della modalità ha, page blob, LRS, ZRS (zone Redundant Storage) o multi-zonale e LRS zonale (single AZ).
@@ -187,6 +207,7 @@ Cloud Volumes ONTAP 9.15.1 sfrutta i Scale Set delle macchine virtuali in modali
 
 
 
+[[support-for-flexcache-write-back]]
 === Supporto per write-back FlexCache
 
 A partire da Cloud Volumes ONTAP 9.15.1, il write-back di FlexCache è supportato come modalità operativa alternativa per la scrittura in una cache.
@@ -197,12 +218,14 @@ Per informazioni su come BlueXP  gestisce FlexCache Volumes, fare riferimento a
 
 
 
+[[upgrade-notes]]
 == Note sull'aggiornamento
 
 Leggi queste note per ulteriori informazioni sull'aggiornamento a questa release.
 
 
 
+[[how-to-upgrade]]
 === Come eseguire l'upgrade
 
 Gli aggiornamenti di Cloud Volumes ONTAP devono essere completati da BlueXP. Non aggiornare Cloud Volumes ONTAP utilizzando Gestione di sistema o l'interfaccia CLI. In questo modo si può influire sulla stabilità del sistema.
@@ -211,12 +234,14 @@ link:http://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/task-updating-ontap
 
 
 
+[[supported-upgrade-path]]
 === Percorso di upgrade supportato
 
 È possibile eseguire l'aggiornamento a Cloud Volumes ONTAP 9.15.1 dalle versioni 9.15.0 e 9.14.1. BlueXP richiederà di aggiornare i sistemi Cloud Volumes ONTAP idonei a questa versione.
 
 
 
+[[downtime]]
 === Downtime
 
 * L'aggiornamento di un sistema a nodo singolo porta il sistema offline per un massimo di 25 minuti, durante i quali l'i/o viene interrotto.
@@ -225,6 +250,7 @@ link:http://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/task-updating-ontap
 
 
 
+[[c4-m4-and-r4-instances-no-longer-supported]]
 === le istanze c4, m4 e r4 non sono più supportate
 
 In AWS, i tipi di istanze c4, m4 e r4 EC2 non sono più supportati con Cloud Volumes ONTAP. Se si dispone di un sistema in esecuzione su un tipo di istanza c4, m4 o r4, è necessario passare a un tipo di istanza nella famiglia di istanze c5, m5 o r5. Non è possibile eseguire l'aggiornamento a questa release fino a quando non si modifica il tipo di istanza.
